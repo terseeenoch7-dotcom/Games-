@@ -1,0 +1,6 @@
+{
+  "name": "GameEarn",
+  "description": "A fun, family-friendly casual gaming platform with arcade classics, Lucky Sky Wheel, daily quests, rewards wallet, and AI-powered smart game discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
