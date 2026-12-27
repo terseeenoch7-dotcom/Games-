@@ -1,0 +1,67 @@
+{
+  "buildId": "build-1798391098683-962169",
+  "buildMode": "url",
+  "websiteUrl": "https://dotasknow.xyz/",
+  "zipFileId": null,
+  "projectId": null,
+  "appName": "My Web App",
+  "packageId": "com.mospark.webapp",
+  "versionName": "1.0.1",
+  "versionCode": 2,
+  "plugins": [
+    "@capacitor/app",
+    "@capacitor/splash-screen",
+    "@capacitor/status-bar",
+    "@capacitor/network"
+  ],
+  "orientation": "unspecified",
+  "splashBackgroundColor": "#0F172A",
+  "splashLaunchShowDuration": 1500,
+  "splashShowSpinner": false,
+  "statusBarStyle": "dark",
+  "statusBarBackgroundColor": "#0F172A",
+  "statusBarOverlaysWebView": false,
+  "permissions": [
+    "INTERNET",
+    "ACCESS_NETWORK_STATE"
+  ],
+  "urlToApk": {
+    "enabled": true,
+    "targetUrl": "https://dotasknow.xyz/",
+    "allowedOrigin": "https://dotasknow.xyz",
+    "appCategory": "auto",
+    "pluginVersion": "1.0.0",
+    "cleartext": false,
+    "compatibilityScore": 85,
+    "allowNavigation": [
+      "dotasknow.xyz",
+      "*.dotasknow.xyz"
+    ]
+  },
+  "platformBanner": {
+    "enabled": false,
+    "url": "https://mospark.site/?ref=MS4LEV9J",
+    "label": "Mospark"
+  },
+  "admob": {
+    "enabled": true,
+    "appId": "ca-app-pub-1621437411635895~8202699272",
+    "bannerUnitId": "ca-app-pub-1621437411635895/9566080276",
+    "interstitialUnitId": "ca-app-pub-1621437411635895/6698045914",
+    "rewardedUnitId": "ca-app-pub-1621437411635895/7437366805",
+    "appOpenUnitId": "ca-app-pub-1621437411635895/4485620312",
+    "rewardedInterstitialUnitId": "ca-app-pub-1621437411635895/8829385230",
+    "bannerEnabled": true,
+    "interstitialEnabled": true,
+    "rewardedEnabled": true,
+    "appOpenEnabled": true,
+    "rewardedInterstitialEnabled": true,
+    "nativeEnabled": false,
+    "nativeUnitId": "",
+    "frequencyMode": "custom",
+    "frequencyIntervalValue": 30,
+    "frequencyIntervalUnit": "seconds",
+    "bannerPosition": "BOTTOM_CENTER",
+    "testMode": false
+  }
+}
